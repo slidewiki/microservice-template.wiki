@@ -6,7 +6,7 @@
 ---
 #### Fedora ####
 There are two ways of installing NodeJS on Fedora. **The easy way** is to enable this [COPR Repo](https://copr.fedorainfracloud.org/coprs/nibbler/nodejs/) and subsequently install node and npm via:
-
+source ~/.profile
 ```
 dnf copr enable nibbler/nodejs
 dnf install nodejs npm
@@ -26,6 +26,10 @@ You can install NodeJS and NPM from your distributors repositories using apt-get
 Alternatively you can enable some PPA, delivering the latest version of NodeJS. Remember that this can cause incompatibilities with potentially installed software, because your overriding your distributors version.
 
 The third way is to execute [this Gist](https://gist.github.com/rmeissn/65b782502233c04f5d48) at your system as a bash script. Please exchange dnf commands with according apt-get commands and read the according alternative text regarding Fedora. It's the same procedure (as every year :P)
+
+**Current working:**
+First: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
+Second: https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
 ### Windows and Mac ###
 ---
