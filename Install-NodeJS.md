@@ -27,7 +27,7 @@ Alternatively you can enable some PPA, delivering the latest version of NodeJS. 
 
 The third way is to execute [this Gist](https://gist.github.com/rmeissn/65b782502233c04f5d48) at your system as a bash script. Please exchange dnf commands with according apt-get commands and read the according alternative text regarding Fedora. It's the same procedure (as every year :P)
 
-**Current working:**
+**Currently working approach:**
 First: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 Second: https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
